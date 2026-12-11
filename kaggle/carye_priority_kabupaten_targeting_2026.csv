@@ -1,0 +1,31 @@
+carye_priority_rank,kemendagri_prov_code,province,kemendagri_regency_code,regency_name,regency_type,bapanas_het_zone,wage_floor_2026_idr,wage_granularity_flag,provincial_poverty_mar2026_pct,benchmark_rice_idr_kg,hh4p_affordability_ratio_pct,wage_rice_purchasing_capacity_kg_mo,structural_risk_tier,carye_pilot_archetype
+1,95,Papua Pegunungan,95.01,Kabupaten Jayawijaya,Kabupaten,Zona 3,4508714,Provincial_UMP_2026,26.34,45000,33.14,100.2,Critical,Archetype_A_Critical_Protein_Access
+2,95,Papua Pegunungan,95.02,Kabupaten Pegunungan Bintang,Kabupaten,Zona 3,4508714,Provincial_UMP_2026,26.34,45000,33.14,100.2,Critical,Archetype_A_Critical_Protein_Access
+3,95,Papua Pegunungan,95.03,Kabupaten Yahukimo,Kabupaten,Zona 3,4508714,Provincial_UMP_2026,26.34,45000,33.14,100.2,Critical,Archetype_A_Critical_Protein_Access
+4,95,Papua Pegunungan,95.04,Kabupaten Tolikara,Kabupaten,Zona 3,4508714,Provincial_UMP_2026,26.34,45000,33.14,100.2,Critical,Archetype_A_Critical_Protein_Access
+5,95,Papua Pegunungan,95.05,Kabupaten Mamberamo Tengah,Kabupaten,Zona 3,4508714,Provincial_UMP_2026,26.34,45000,33.14,100.2,Critical,Archetype_A_Critical_Protein_Access
+6,95,Papua Pegunungan,95.06,Kabupaten Yalimo,Kabupaten,Zona 3,4508714,Provincial_UMP_2026,26.34,45000,33.14,100.2,Critical,Archetype_A_Critical_Protein_Access
+7,95,Papua Pegunungan,95.07,Kabupaten Lanny Jaya,Kabupaten,Zona 3,4508714,Provincial_UMP_2026,26.34,45000,33.14,100.2,Critical,Archetype_A_Critical_Protein_Access
+8,95,Papua Pegunungan,95.08,Kabupaten Nduga,Kabupaten,Zona 3,4508714,Provincial_UMP_2026,26.34,45000,33.14,100.2,Critical,Archetype_A_Critical_Protein_Access
+9,33,Jawa Tengah,33.04,Kabupaten Banjarnegara,Kabupaten,Zona 1,2327813,District_UMK_2026,9.21,15706,22.4,148.2,High,Archetype_B_Java_UMK_Squeeze_RiceBelt
+10,33,Jawa Tengah,33.12,Kabupaten Wonogiri,Kabupaten,Zona 1,2335126,District_UMK_2026,9.21,15706,22.33,148.7,High,Archetype_B_Java_UMK_Squeeze_RiceBelt
+11,33,Jawa Tengah,33.14,Kabupaten Sragen,Kabupaten,Zona 1,2337700,District_UMK_2026,9.21,15706,22.31,148.8,High,Archetype_B_Java_UMK_Squeeze_RiceBelt
+12,33,Jawa Tengah,33.16,Kabupaten Blora,Kabupaten,Zona 1,2345695,District_UMK_2026,9.21,15706,22.23,149.4,High,Archetype_B_Java_UMK_Squeeze_RiceBelt
+13,32,Jawa Barat,32.18,Kabupaten Pangandaran,Kabupaten,Zona 1,2351250,District_UMK_2026,6.54,15706,22.18,149.7,High,Archetype_B_Java_UMK_Squeeze_RiceBelt
+14,32,Jawa Barat,32.08,Kabupaten Kuningan,Kabupaten,Zona 1,2369380,District_UMK_2026,6.54,15706,22.01,150.9,High,Archetype_B_Java_UMK_Squeeze_RiceBelt
+15,32,Jawa Barat,32.07,Kabupaten Ciamis,Kabupaten,Zona 1,2373644,District_UMK_2026,6.54,15706,21.97,151.1,High,Archetype_B_Java_UMK_Squeeze_RiceBelt
+16,33,Jawa Tengah,33.17,Kabupaten Rembang,Kabupaten,Zona 1,2386305,District_UMK_2026,9.21,15706,21.85,151.9,High,Archetype_B_Java_UMK_Squeeze_RiceBelt
+17,33,Jawa Tengah,33.23,Kabupaten Temanggung,Kabupaten,Zona 1,2397000,District_UMK_2026,9.21,15706,21.75,152.6,High,Archetype_B_Java_UMK_Squeeze_RiceBelt
+18,33,Jawa Tengah,33.15,Kabupaten Grobogan,Kabupaten,Zona 1,2399186,District_UMK_2026,9.21,15706,21.73,152.8,High,Archetype_B_Java_UMK_Squeeze_RiceBelt
+19,33,Jawa Tengah,33.05,Kabupaten Kebumen,Kabupaten,Zona 1,2400000,District_UMK_2026,9.21,15706,21.73,152.8,High,Archetype_B_Java_UMK_Squeeze_RiceBelt
+20,33,Jawa Tengah,33.29,Kabupaten Brebes,Kabupaten,Zona 1,2400350,District_UMK_2026,9.21,15706,21.72,152.8,High,Archetype_B_Java_UMK_Squeeze_RiceBelt
+21,33,Jawa Tengah,33.06,Kabupaten Purworejo,Kabupaten,Zona 1,2401961,District_UMK_2026,9.21,15706,21.71,152.9,High,Archetype_B_Java_UMK_Squeeze_RiceBelt
+22,33,Jawa Tengah,33.27,Kabupaten Pemalang,Kabupaten,Zona 1,2433254,District_UMK_2026,9.21,15706,21.43,154.9,High,Archetype_B_Java_UMK_Squeeze_RiceBelt
+23,33,Jawa Tengah,33.07,Kabupaten Wonosobo,Kabupaten,Zona 1,2455038,District_UMK_2026,9.21,15706,21.24,156.3,High,Archetype_B_Java_UMK_Squeeze_RiceBelt
+24,53,Nusa Tenggara Timur,53.01,Kabupaten Kupang,Kabupaten,Zona 2,2455898,Provincial_UMP_2026,17.52,15706,21.23,156.4,Critical,Archetype_A_Critical_Protein_Access
+25,53,Nusa Tenggara Timur,53.02,Kabupaten Timor Tengah Selatan,Kabupaten,Zona 2,2455898,Provincial_UMP_2026,17.52,15706,21.23,156.4,Critical,Archetype_A_Critical_Protein_Access
+26,53,Nusa Tenggara Timur,53.03,Kabupaten Timor Tengah Utara,Kabupaten,Zona 2,2455898,Provincial_UMP_2026,17.52,15706,21.23,156.4,Critical,Archetype_A_Critical_Protein_Access
+27,53,Nusa Tenggara Timur,53.04,Kabupaten Belu,Kabupaten,Zona 2,2455898,Provincial_UMP_2026,17.52,15706,21.23,156.4,Critical,Archetype_A_Critical_Protein_Access
+28,53,Nusa Tenggara Timur,53.05,Kabupaten Alor,Kabupaten,Zona 2,2455898,Provincial_UMP_2026,17.52,15706,21.23,156.4,Critical,Archetype_A_Critical_Protein_Access
+29,53,Nusa Tenggara Timur,53.06,Kabupaten Flores Timur,Kabupaten,Zona 2,2455898,Provincial_UMP_2026,17.52,15706,21.23,156.4,Critical,Archetype_A_Critical_Protein_Access
+30,53,Nusa Tenggara Timur,53.07,Kabupaten Sikka,Kabupaten,Zona 2,2455898,Provincial_UMP_2026,17.52,15706,21.23,156.4,Critical,Archetype_A_Critical_Protein_Access
